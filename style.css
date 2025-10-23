@@ -1,0 +1,72 @@
+#hero{
+    
+    background-color: black;
+    height: 100px;
+    color: wheat;
+    text-align: center;
+}
+
+#about{
+    background-color: wheat;
+    height: 140px;
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+    
+    
+}
+
+.main{
+     color: wheat;
+    background-color: black;
+    max-width: 800px;
+    text-align: center;
+    margin: auto;
+    height: 230px;
+}
+
+    
+#edu-box{
+    background-color: goldenrod;
+    color: black;
+    max-width: 500px;
+    margin: auto;
+}
+
+#skill-box{
+    background-color: goldenrod;
+    color: black;
+    max-width: 500px;
+    margin: auto;
+}
+
+
+#project-box{
+    background-color: goldenrod;
+    color: black;
+    max-width: 500px;
+    margin: auto;
+    
+}
+
+#con{
+     color: wheat;
+    background-color: black;
+    max-width: 800px;
+    text-align: center;
+    margin: auto;
+    height: 130px;
+}
+#con-box{
+    background-color: goldenrod;
+    color: black;
+    max-width: 500px;
+    margin: auto;
+}
+footer{
+    color: wheat;
+    text-align: center;
+    background-color: black;
+    height: 20px
+    
+}
